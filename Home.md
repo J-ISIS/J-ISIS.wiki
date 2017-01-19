@@ -9,6 +9,10 @@ Subfield pick lists, Numerous Enhancements, and bug fixes. Details are described
 
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis_suite.10.March.2016.zip>
 
+Special version of J-ISIS 10 March 2016 for Mac OS X Mavericks so that it integrates the Mac OS X GUI. It fixes some special Mac differences. Java SE Development Kit 8u91 is needed (or newest). 
+
+<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis-mac-10-March-2016.zip>
+
 ## **10 March 2016 Final Release Note**:
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.10.March.2016.Release.Note.pdf>
 

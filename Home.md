@@ -7,7 +7,11 @@ Subfield pick lists, Numerous Enhancements, and bug fixes. Details are described
 
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis_suite.10.March.2016.zip>
 
+## **10 March 2016 Final Release Note**:
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.10.March.2016.Release.Note.pdf>
+
+## **J-ISIS Reference Manual**:
+New chapters on "J-ISIS History Mechanism" and "Template Databases authority and liteBibliographic“. Plus corrections, some updates, and details added. 
 
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.Reference.Manual.23.March.2015.pdf>
 

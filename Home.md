@@ -7,3 +7,8 @@ Subfield pick lists, Numerous Enhancements, and bug fixes. Details are described
 
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis_suite.10.March.2016.zip>
 
+<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.10.March.2016.Release.Note.pdf>
+
+<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.Reference.Manual.23.March.2015.pdf>
+
+

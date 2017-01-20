@@ -24,7 +24,9 @@
 
 <https://github.com/jcd92410/J-ISIS/blob/master/Pick%20Lists%20J-ISIS%2010%20March%202016.pdf>
 
-* The Release Note describes the main Improvements and Bug fixes of J-ISIS 10 March 2016 Release final product 
+* The Release Note describes the main Improvements and Bug fixes of J-ISIS 10 March 2016 Release final product. 
+
+<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.10.March.2016.Release.Note.pdf>
 
 * This document written by Médard Boeglin describes how J-ISIS is used to build the search able FIMS (Festival International de Musique Sacrée) database and to produce HTML reports. 
 

@@ -60,5 +60,6 @@
 
 <https://github.com/jcd92410/J-ISIS/blob/master/INNZ-Metadata.pdf>
 
-* Describe Web-JISIS implementation and the different features offered. Many screen shots to show how you can use it. 
+* Describe Web-JISIS implementation and the different features offered. Many screen shots to show how you can use it.
+ 
 <https://github.com/jcd92410/Web-JISIS/releases/download/V1.0.0/Web-JISIS.10.March.2016.pdf>

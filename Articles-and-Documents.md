@@ -43,6 +43,8 @@
 <https://github.com/jcd92410/J-ISIS/blob/master/JISIS-TEST.rar>
 
 * This document explains and demonstrates how some of the features offered by HTML5, CSS3, and JavaScript can be used inside J-ISIS print formats. 
+ 
+<https://github.com/jcd92410/J-ISIS/blob/master/Playing%20with%20new%20Web%20technologies%20in%20J-ISIS.pdf>
 
 * Step by Step Instructions for Retrieving MARC Format Bibliographic Records from Z39.50 Servers using J-ISIS Z39.50 client and Importing them to J-ISIS 
 

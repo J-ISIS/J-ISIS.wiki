@@ -40,6 +40,8 @@
 
 * Full NetBeans Project with a small test to create an empty database and add records 
 
+<https://github.com/jcd92410/J-ISIS/blob/master/JISIS-TEST.rar>
+
 * This document explains and demonstrates how some of the features offered by HTML5, CSS3, and JavaScript can be used inside J-ISIS print formats. 
 
 * Step by Step Instructions for Retrieving MARC Format Bibliographic Records from Z39.50 Servers using J-ISIS Z39.50 client and Importing them to J-ISIS 
@@ -55,4 +57,4 @@
 <https://github.com/jcd92410/J-ISIS/blob/master/INNZ-Metadata.pdf>
 
 * Describe Web-JISIS implementation and the different features offered. Many screen shots to show how you can use it. 
-
+<https://github.com/jcd92410/Web-JISIS/releases/download/V1.0.0/Web-JISIS.10.March.2016.pdf>

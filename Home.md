@@ -31,9 +31,12 @@ New chapters on "J-ISIS History Mechanism" and "Template Databases authority and
 <https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.Reference.Manual.23.March.2015.pdf>
 
 The document below describes the new pick list features (field and subfield level) introduced in J-ISIS 10 March 2016 final project 
+
 <https://github.com/jcd92410/J-ISIS/blob/master/Pick%20Lists%20J-ISIS%2010%20March%202016.pdf>
 
-The document below is updated and describes the new data entry features introduced in J-ISIS 10 March 2016 final project, Pick Lists, Validation Rules.BLOB Images. Plus Digital Library documents. 
+The document below is updated and describes the new data entry features introduced in J-ISIS 10 March 2016 final project, Pick Lists, Validation Rules.BLOB Images. Plus Digital Library documents.
+ 
+<https://github.com/jcd92410/J-ISIS/blob/master/Data%20Entry%2010%20March%202016.pdf>
 
 ## Web-JISIS 10 March 2016
 

@@ -9,7 +9,7 @@ Subfield pick lists, Numerous Enhancements, and bug fixes. Details are described
 
 **Windows, Linux release**:
 
-<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis_suite.10.March.2016.zip>
+<https://github.com/J-ISIS/J-ISIS/releases/download/v1.0/jisis_suite.10.March.2016.zip>
 
 **The Mac OS X release**:
 
@@ -18,32 +18,32 @@ Special version of J-ISIS 10 March 2016 for Mac OS X Mavericks so that it integr
 The document below explains how to install and customize J-ISIS on Mac OS X Mavericks. It also contains 
 screen shots of main functionalities on Mac OS X. 
 
-<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis-mac-10-March-2016.pdf>
+<https://github.com/J-ISIS/J-ISIS/releases/download/v1.0/jisis-mac-10-March-2016.pdf>
 
-<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/jisis-mac-10-March-2016.zip>
+<https://github.com/J-ISIS/J-ISIS/releases/download/v1.0/jisis-mac-10-March-2016.zip>
 
 ## **J-ISIS 10 March 2016 Final Release Note**:
-<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.10.March.2016.Release.Note.pdf>
+<https://github.com/J-ISIS/J-ISIS/releases/download/v1.0/J-ISIS.10.March.2016.Release.Note.pdf>
 
 ## **J-ISIS Reference Manual**:
 New chapters on "J-ISIS History Mechanism" and "Template Databases authority and liteBibliographic“. Plus corrections, some updates, and details added. 
 
-<https://github.com/jcd92410/J-ISIS/releases/download/v1.0/J-ISIS.Reference.Manual.23.March.2015.pdf>
+<https://github.com/J-ISIS/J-ISIS/releases/download/v1.0/J-ISIS.Reference.Manual.23.March.2015.pdf>
 
 The document below describes the new pick list features (field and subfield level) introduced in J-ISIS 10 March 2016 final project 
 
-<https://github.com/jcd92410/J-ISIS/blob/master/Pick%20Lists%20J-ISIS%2010%20March%202016.pdf>
+<https://github.com/J-ISIS/J-ISIS/blob/master/Pick%20Lists%20J-ISIS%2010%20March%202016.pdf>
 
 The document below is updated and describes the new data entry features introduced in J-ISIS 10 March 2016 final project, Pick Lists, Validation Rules.BLOB Images. Plus Digital Library documents.
  
-<https://github.com/jcd92410/J-ISIS/blob/master/Data%20Entry%2010%20March%202016.pdf>
+<https://github.com/J-ISIS/J-ISIS/blob/master/Data%20Entry%2010%20March%202016.pdf>
 
 ## Web-JISIS 10 March 2016
 
 The document below describes Web-JISIS implementation and the different features offered. Many screen shots to show how you can use it. 
 
-<https://github.com/jcd92410/Web-JISIS/releases/download/V1.0.0/Web-JISIS.10.March.2016.pdf>
+<https://github.com/J-ISIS/Web-JISIS/releases/download/V1.0.0/Web-JISIS.10.March.2016.pdf>
 
 This release uses Twitter Bootstrap 3 framework for a better UI and Responsive Web design. User authentication from J-ISIS database server Apache Shiro implementation. 
 
-<https://github.com/jcd92410/Web-JISIS/releases/download/V1.0.0/Web-JISIS3.war>
+<https://github.com/J-ISIS/Web-JISIS/releases/download/V1.0.0/Web-JISIS3.war>
